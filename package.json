@@ -1,0 +1,26 @@
+{
+  "name": "eze",
+  "version": "0.1.0",
+  "description": "Eze.js — a lightweight file-based routing web framework on top of Express, with Tailwind CSS built-in",
+  "type": "module",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "dev:css": "tailwindcss -i src/styles/input.css -o public/styles.css --watch=always",
+    "dev:server": "tsx watch --clear-screen=false --ignore \"./public/**\" --ignore \"./dist/**\" --ignore \"./node_modules/**\" src/index.ts",
+    "dev": "concurrently -k -n css,srv -c cyan,magenta \"npm:dev:css\" \"npm:dev:server\"",
+    "build:css": "tailwindcss -i src/styles/input.css -o public/styles.css --minify",
+    "build": "npm run build:css && tsc",
+    "start": "node dist/src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.30",
+    "concurrently": "^8.2.2",
+    "tailwindcss": "^3.4.3",
+    "tsx": "^4.7.1",
+    "typescript": "^5.4.3"
+  }
+}

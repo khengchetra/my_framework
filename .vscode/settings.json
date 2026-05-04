@@ -1,0 +1,13 @@
+{
+  "files.associations": {
+    "*.eze": "eze"
+  },
+  "material-icon-theme.files.customClones": [
+    {
+      "name": "eze",
+      "base": "react_ts",
+      "color": "amber-400",
+      "fileExtensions": ["eze"]
+    }
+  ]
+}

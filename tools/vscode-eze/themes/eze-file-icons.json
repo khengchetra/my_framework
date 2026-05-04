@@ -1,0 +1,18 @@
+{
+  "iconDefinitions": {
+    "_eze_file_light": {
+      "iconPath": "../icons/eze-light.svg"
+    },
+    "_eze_file_dark": {
+      "iconPath": "../icons/eze-dark.svg"
+    }
+  },
+  "fileExtensions": {
+    "eze": "_eze_file_dark"
+  },
+  "light": {
+    "fileExtensions": {
+      "eze": "_eze_file_light"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+/// <reference path="../eze-env.d.ts" />
+/** @jsxRuntime classic */
+/** @jsx h */
+import { h } from "../eze";
+
+export default function Home() {
+  return (
+    <div className="min-h-screen bg-zinc-950 flex items-center justify-center px-6">
+      <div className="text-center">
+        <img
+          src="/logo.svg"
+          alt="EZE logo"
+          className="mx-auto mb-8 h-24 w-24 md:h-32 md:w-32"
+        />
+
+        <p className="text-xs tracking-[0.3em] uppercase text-amber-500 mb-4">
+          Framework
+        </p>
+
+        <h1 className="text-5xl md:text-7xl font-thin text-white leading-tight mb-3">
+          Welcome To
+        </h1>
+
+        <h2 className="text-5xl md:text-7xl font-bold text-amber-400 tracking-widest uppercase mb-6">
+          EZE
+        </h2>
+        <p className="text-zinc-400 text-sm tracking-widest uppercase">
+          Enjoy with framework EZE
+        </p>
+      </div>
+    </div>
+  );
+}

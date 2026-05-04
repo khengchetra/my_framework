@@ -1,0 +1,47 @@
+{
+  "name": "eze-vscode",
+  "displayName": "Eze Language Support",
+  "description": "VS Code language support for .eze files: full TSX/JSX syntax highlighting, Eze directives, and the Eze file icon.",
+  "version": "0.4.0",
+  "publisher": "eze",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Other"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "eze",
+        "aliases": [
+          "Eze",
+          "eze"
+        ],
+        "extensions": [
+          ".eze"
+        ],
+        "icon": {
+          "light": "./icons/eze-light.svg",
+          "dark": "./icons/eze-dark.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "eze",
+        "scopeName": "source.eze",
+        "path": "./syntaxes/eze.tmLanguage.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "eze-file-icons",
+        "label": "Eze File Icons",
+        "path": "./themes/eze-file-icons.json"
+      }
+    ]
+  }
+}

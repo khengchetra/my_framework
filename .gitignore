@@ -1,0 +1,10 @@
+node_modules/
+dist/
+public/styles.css
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+.cache/
+.tsbuildinfo
